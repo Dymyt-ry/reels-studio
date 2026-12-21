@@ -1,0 +1,332 @@
+{
+  "id": "ep01",
+  "title": "Day 6 - The Knock",
+  "lang": "en",
+  "voice": "Samantha",
+  "rate": 178,
+  "fps": 30,
+  "hud": {
+    "day": 6,
+    "people": 5,
+    "temp": -31
+  },
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Day six. Someone is knocking on the hatch.",
+      "keywords": [
+        "knocking"
+      ],
+      "scene": {
+        "kind": "room",
+        "room": "hatch",
+        "chars": [
+          {
+            "x": 300,
+            "color": "#ff9f43",
+            "expr": "worried",
+            "hat": "beanie",
+            "scale": 1.9
+          }
+        ]
+      },
+      "sfx": [
+        {
+          "at": 80,
+          "clip": "thud",
+          "gain": -4
+        },
+        {
+          "at": 380,
+          "clip": "thud",
+          "gain": -4
+        },
+        {
+          "at": 680,
+          "clip": "thud",
+          "gain": -4
+        }
+      ],
+      "lead": 0.05
+    },
+    {
+      "id": "count",
+      "text": "Five of you inside. Everyone is accounted for.",
+      "keywords": [
+        "accounted"
+      ],
+      "scene": {
+        "kind": "room",
+        "room": "table",
+        "chars": [
+          {
+            "x": 150,
+            "color": "#5f9cff",
+            "expr": "asleep"
+          },
+          {
+            "x": 345,
+            "color": "#ff6b81",
+            "expr": "asleep"
+          },
+          {
+            "x": 540,
+            "color": "#ff9f43",
+            "expr": "worried",
+            "hat": "beanie"
+          },
+          {
+            "x": 735,
+            "color": "#2ed573",
+            "expr": "asleep"
+          },
+          {
+            "x": 930,
+            "color": "#a29bfe",
+            "expr": "asleep"
+          }
+        ]
+      },
+      "sfx": [
+        {
+          "at": "start",
+          "clip": "whoosh",
+          "gain": -10
+        }
+      ]
+    },
+    {
+      "id": "tablet",
+      "text": "Then your tablet lights up.",
+      "keywords": [
+        "tablet"
+      ],
+      "scene": {
+        "kind": "chat",
+        "chat": {
+          "title": "BUNKER 5",
+          "sub": "5 members",
+          "messages": [
+            {
+              "from": "Mara",
+              "text": "Open the hatch. It's me.",
+              "atMs": 700,
+              "flag": "LAST SEEN: DAY 3"
+            }
+          ]
+        }
+      },
+      "sfx": [
+        {
+          "at": "start",
+          "clip": "whoosh",
+          "gain": -10
+        }
+      ],
+      "pad": 0.9
+    },
+    {
+      "id": "mara",
+      "text": "Mara. Who walked out on day three.",
+      "keywords": [
+        "Mara",
+        "three"
+      ],
+      "scene": {
+        "kind": "chat",
+        "chat": {
+          "title": "BUNKER 5",
+          "sub": "5 members",
+          "messages": [
+            {
+              "from": "Mara",
+              "text": "Open the hatch. It's me.",
+              "atMs": -1,
+              "flag": "LAST SEEN: DAY 3"
+            },
+            {
+              "from": "Mara",
+              "text": "Going for the generator.",
+              "atMs": -1,
+              "old": true
+            },
+            {
+              "from": "You",
+              "text": "Mara??",
+              "atMs": 1300,
+              "me": true
+            }
+          ]
+        }
+      },
+      "pad": 0.6
+    },
+    {
+      "id": "camera",
+      "text": "You check the hatch camera.",
+      "keywords": [
+        "camera"
+      ],
+      "scene": {
+        "kind": "cctv"
+      },
+      "sfx": [
+        {
+          "at": "start",
+          "clip": "whoosh",
+          "gain": -10
+        },
+        {
+          "at": 200,
+          "clip": "tick",
+          "gain": -6
+        }
+      ]
+    },
+    {
+      "id": "thermal",
+      "text": "The thermal view shows no heat at all.",
+      "keywords": [
+        "no",
+        "heat"
+      ],
+      "scene": {
+        "kind": "cctv",
+        "thermal": true
+      },
+      "sfx": [
+        {
+          "at": "start",
+          "clip": "riser",
+          "gain": -12
+        }
+      ]
+    },
+    {
+      "id": "sensor",
+      "text": "The knocking stops. Then the door sensor beeps.",
+      "keywords": [
+        "stops",
+        "beeps"
+      ],
+      "scene": {
+        "kind": "room",
+        "room": "hatch",
+        "chars": [
+          {
+            "x": 300,
+            "color": "#ff9f43",
+            "expr": "shocked",
+            "hat": "beanie",
+            "scale": 1.9
+          }
+        ]
+      },
+      "sfx": [
+        {
+          "atWord": "beeps",
+          "clip": "beep",
+          "gain": -6
+        },
+        {
+          "atWord": "beeps",
+          "offsetMs": 400,
+          "clip": "beep",
+          "gain": -6
+        }
+      ]
+    },
+    {
+      "id": "six",
+      "text": "It now counts six people inside.",
+      "keywords": [
+        "six"
+      ],
+      "scene": {
+        "kind": "room",
+        "room": "table",
+        "chars": [
+          {
+            "x": 150,
+            "color": "#5f9cff",
+            "expr": "asleep"
+          },
+          {
+            "x": 345,
+            "color": "#ff6b81",
+            "expr": "asleep"
+          },
+          {
+            "x": 540,
+            "color": "#ff9f43",
+            "expr": "shocked",
+            "hat": "beanie"
+          },
+          {
+            "x": 735,
+            "color": "#2ed573",
+            "expr": "asleep"
+          },
+          {
+            "x": 930,
+            "color": "#a29bfe",
+            "expr": "asleep"
+          }
+        ]
+      },
+      "hud": {
+        "people": 6
+      },
+      "sfx": [
+        {
+          "atWord": "six",
+          "clip": "tick",
+          "gain": -3
+        },
+        {
+          "atWord": "six",
+          "clip": "pop",
+          "gain": -8
+        }
+      ],
+      "hudAtWord": "six"
+    },
+    {
+      "id": "vote",
+      "text": "What do you do?",
+      "keywords": [],
+      "scene": {
+        "kind": "vote",
+        "options": [
+          "WAKE THE TEAM",
+          "LOOK BEHIND YOU"
+        ],
+        "comment": "Comment WAKE or LOOK",
+        "part": "PART 1 · A FICTIONAL STORY"
+      },
+      "sfx": [
+        {
+          "at": "start",
+          "clip": "riser",
+          "gain": -14
+        },
+        {
+          "at": 900,
+          "clip": "pop",
+          "gain": -6
+        },
+        {
+          "at": 1150,
+          "clip": "pop",
+          "gain": -6
+        }
+      ],
+      "pad": 2.6
+    }
+  ],
+  "tts": {
+    "provider": "elevenlabs",
+    "model": "eleven_v4",
+    "voiceId": "TX3LPaxmHKxFdv7VOQHJ"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "name": "reels-studio",
+  "version": "0.1.0",
+  "private": true,
+  "description": "JSON-driven 9:16 reel generator (Remotion): 2D storytime and 3D low-poly \"how to build X\" explainers. Voice first, timings second.",
+  "scripts": {
+    "make": "node scripts/make.mjs",
+    "audio": "node scripts/build-audio.mjs",
+    "studio": "remotion studio src/index.ts",
+    "qa": "node scripts/qa-contact-sheet.mjs",
+    "stills": "node scripts/stills.mjs",
+    "analyze": "node scripts/analyze-reel.mjs",
+    "typecheck": "tsc --noEmit -p ."
+  },
+  "dependencies": {
+    "@react-three/fiber": "9.8.2",
+    "@remotion/cli": "4.0.550",
+    "@remotion/three": "4.0.550",
+    "@types/three": "0.187.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.550",
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "typescript": "^5.6.0"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.12"
+  }
+}

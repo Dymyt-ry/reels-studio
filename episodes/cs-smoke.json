@@ -1,0 +1,61 @@
+{
+  "id": "cs-smoke",
+  "title": "Czech smoke test",
+  "lang": "cs",
+  "voice": "Zuzana",
+  "rate": 170,
+  "fps": 30,
+  "labels": {
+    "day": "DEN",
+    "people": "LIDÉ",
+    "temp": "TEPLOTA"
+  },
+  "hud": {
+    "day": 6,
+    "people": 5,
+    "temp": -31
+  },
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Příliš žluťoučký kůň úpěl ďábelské ódy.",
+      "keywords": [
+        "kůň"
+      ],
+      "lead": 0.05,
+      "scene": {
+        "kind": "room",
+        "room": "hatch",
+        "chars": [
+          {
+            "x": 300,
+            "color": "#ff9f43",
+            "expr": "worried",
+            "hat": "beanie",
+            "scale": 1.9
+          }
+        ]
+      }
+    },
+    {
+      "id": "vote",
+      "text": "Co uděláš?",
+      "keywords": [],
+      "pad": 2.0,
+      "scene": {
+        "kind": "vote",
+        "options": [
+          "VZBUĎ TÝM",
+          "PODÍVEJ SE ZA SEBE"
+        ],
+        "comment": "Napiš VZBUĎ nebo PODÍVEJ",
+        "part": "DÍL 1 · VYMYŠLENÝ PŘÍBĚH"
+      }
+    }
+  ],
+  "tts": {
+    "provider": "elevenlabs",
+    "model": "eleven_v4",
+    "voiceId": "pt8Kvp57SW3o4WuGqWZG"
+  }
+}
